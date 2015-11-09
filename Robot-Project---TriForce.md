@@ -6,6 +6,7 @@ System Installation and Documentation (17/3/2015)
 
 On the first day of this class, we set up our Raspberry Pi and then had our very first experience with Python programming language. After setting up all the connection by plugging in the monitor, mouse, keyboard, Ethernet and power cables, we installed a fresh Operating System, which called Raspbian, into the Raspberry Pi. By holding shift key while turning on the Pi, we entered the OS installation screen. We can install a new one from there by following the instruction.
 ![Installing OS](https://flic.kr/p/ASSPaG)
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/55828484@N08/22891869182/in/dateposted-public/" title="Screen Shot 2015-04-01 at 5.40.45 AM"><img src="https://farm1.staticflickr.com/737/22891869182_787c6a190c_b.jpg" width="950" height="794" alt="Screen Shot 2015-04-01 at 5.40.45 AM"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 The installation is pretty easy and straightforward but it will take a while.
 
