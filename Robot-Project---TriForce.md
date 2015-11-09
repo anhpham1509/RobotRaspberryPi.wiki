@@ -8,6 +8,7 @@ On the first day of this class, we set up our Raspberry Pi and then had our very
 ![Installing OS](https://farm1.staticflickr.com/737/22891869182_787c6a190c_b.jpg)
 
 The installation is pretty easy and straightforward but it will take a while.
+![Waiting time](https://farm1.staticflickr.com/565/22905305865_d9035ec067_b.jpg)
 
 When the installation was done we logged in the Raspberry Pi with username "pi" and password "raspberry". You can enter graphical GUI of your Pi like you are Windows by command "startx" but we prefered using command lines GUI. It is recommended to update and upgrade your Pi. With the internet cable already plugged in, we can do that by entering "sudo apt-get update" and "sudo apt-get upgrade" into the Terminal. This process also took a while.
 
